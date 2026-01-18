@@ -1,0 +1,23 @@
+{
+  "name": "730_githubjenkins",
+  "version": "1.0.0",
+  "description": "730_GithubJenkins Project",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prashant485/730_GithubJenkins.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Prashant485/730_GithubJenkins/issues"
+  },
+  "homepage": "https://github.com/Prashant485/730_GithubJenkins#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9"
+  }
+}
